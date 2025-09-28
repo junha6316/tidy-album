@@ -1,0 +1,17 @@
+{
+  "name": "@tidy/server",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@hono/standard-validator": "^0.1.5",
+    "drizzle-orm": "^0.44.5",
+    "hono-openapi": "^1.0.8",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.40.0"
+  }
+}
